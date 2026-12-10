@@ -40,8 +40,7 @@ public class MainActivity extends Activity {
             PyObject engine = py.getModule("engine");
 
             StringBuilder sb = new StringBuilder();
-            sb.append("Python 版本: ").append(py.getPlatform().getVersion()).append("\n");
-            sb.append("numpy 版本: ").append(engine.callAttr("version").toString()).append("\n\n");
+            sb.append("版本: ").append(engine.callAttr("version").toString()).append("\n\n");
 
             sb.append(engine.callAttr("matmul_test", 100).toString()).append("\n");
             sb.append(engine.callAttr("matmul_test", 200).toString()).append("\n\n");
