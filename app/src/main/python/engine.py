@@ -1,10 +1,11 @@
 """Chaquopy + numpy 验证脚本。"""
+import sys
 import numpy as np
 
 
 def version():
-    """返回 numpy 版本字符串。"""
-    return "numpy " + np.__version__
+    """返回 Python 与 numpy 版本字符串。"""
+    return "Python " + sys.version.split()[0] + ", numpy " + np.__version__
 
 
 def matmul_test(n=100):
